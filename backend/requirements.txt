@@ -1,0 +1,8 @@
+# 後端執行
+ultralytics>=8.4.0
+opencv-python
+fastapi
+uvicorn
+# 後端測試（python -m pytest）
+httpx
+pytest
